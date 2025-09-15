@@ -1,0 +1,214 @@
+{
+  "users": {},
+  "recent": [
+    {
+      "t": 1757900479044,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757901079385,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757901679729,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757902280038,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757902880358,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757903480660,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757904081029,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757904681384,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757905281724,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757905882053,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757906482427,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757907082795,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757907683059,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757908283387,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757908883751,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757909484102,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757910084484,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757910684774,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757911285151,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757911885492,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757912485878,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757913086194,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757913686545,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757914286858,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757914887219,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757915487556,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757916087880,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757916688199,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757917288559,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    },
+    {
+      "t": 1757917888943,
+      "status": "draw",
+      "action": "none",
+      "spendSol": 0
+    }
+  ],
+  "votes": {
+    "burn": 0,
+    "airdrop": 0
+  },
+  "userVotes": {},
+  "sessionVotes": {},
+  "ipVotes": {},
+  "phase": "voting",
+  "voteWindowEndsAt": 1757918488944,
+  "lastError": "Draw — starting a new round",
+  "stats": {
+    "totalCycles": 20,
+    "totalWins": 0,
+    "totalSpendSol": 0.779458922,
+    "totalBurnTokens": 2284252.6617690003,
+    "totalAirdropTokens": 6480685.304,
+    "totalAirdropRecipients": 74,
+    "burnWins": 16,
+    "airdropWins": 4,
+    "lastWinner": "burn",
+    "lastSpendSol": 0.003115151,
+    "lastBurnTokens": 84990.365852,
+    "log24h": []
+  },
+  "supply": {
+    "initialRaw": "998227275141889",
+    "lastRaw": "996010894325425",
+    "updatedAt": 1757630275339
+  }
+}
